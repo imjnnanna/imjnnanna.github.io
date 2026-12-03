@@ -4,6 +4,7 @@
         <meta charset='utf-8'/>
         <title>Home</title>
         <link rel='stylesheet' href='/assets/css/styles.css'/>
+        <link rel='icon' type='image/x-icon' href='/favicon.ico'/>
     </head>
     <body>
         <header>
@@ -12,7 +13,7 @@
         
             
             <a href="/blog.html" >
-                blog
+                writing
             </a>
         
              
@@ -32,28 +33,49 @@
              
                 |
             
-            <a href="/links.html" >
-                links
+            <a href="/qotd.html" >
+                QotD
             </a>
         
              
                 |
             
-            <a href="/qotd.html" >
-                QotD
+            <a href="/links.html" >
+                links
             </a>
         
     </nav>
 </header>
-        <hr/>
+        <hr/ class="header-hr">
         <main id="homepage">
-    <p>Hi, I'm Jewon. I'm a third-year CS major at Yale.</p>
+    <p id="intro">Hi! My name is Jewon.<br>I'm a computer science student at Yale in my senior year, interested in distributed systems, infrastructure, and algorithmic problem-solving.</p>
 
     <img src="assets/images/headshot.jpg" alt="Headshot">
 
-    <p>I code, game, write, make music, and carve. <br>Favorite places to learn: classes, computers, Duolingo (🦉)</p>
+    <div id="likes">
+        <div class="like">
+            <p>Things I like to do:</p>
+            <ul>
+                <li>Code</li>
+                <li>Game</li>
+                <li>Write</li>
+                <li>Make music</li>
+                <li>Draw</li>
+            </ul>
+        </div>
+        <div class="like">
+            <p>Favorite places to learn:</p>
+            <ul>
+                <li>Classes</li>
+                <li>Computers</li>
+                <li>Random textbook pdfs</li>
+                <li>Wikipedia rabbit holes</li>
+                <li>Duolingo!</li>
+            </ul>
+        </div>
+    </div>    
 
-    <p>In my free time, I love working out, listening to pop songs from the 2010s, and taking excessively long naps. I also love but am horrible at playing chess and go.</p>
+    <p>In my free time, I like to draw comics, vibe apps to attempt to boost my productivity, and take excessively long naps. I also love but am horrible at playing chess and go.</p>
 
     <!-- <p>
         TODO bug fixes: cart_poster.pdf, iphone heading error, nav bar overflow, dark mode
@@ -61,7 +83,7 @@
 </main>
 
         <!-- <p>this site's url is: /</p> -->
-        <hr/>
+        <hr/ class="footer-hr">
         <footer>
     <nav>
         <a href="https://www.linkedin.com/in/jewon-im-478570177/">Linkedin</a>

@@ -3,6 +3,11 @@ html {
   width: 640px;
   margin: auto;
 }
+/* .header-hr,
+.footer-hr {
+  width: 70vw;
+  margin-left: calc(50% - 35vw);
+} */
 
 body {
   font-family: monospace, monospace;
@@ -27,6 +32,13 @@ header > nav {
   font-size: 16px;
   color: #97bd99;
 }
+@media screen and (max-width: 700px) {
+  header > nav {
+    float: none;
+    text-align: center;
+    margin-left: 0;
+  }
+}
 
 footer {
   font-size: 14px;
@@ -39,7 +51,7 @@ footer {
 main {
   margin: 30px 0px;
 }
-main#homepage {
+main#homepage #intro {
   text-align: center;
 }
 main#homepage img {
@@ -53,6 +65,16 @@ main#homepage p.regular {
 }
 main.regular {
   font-size: 16px;
+}
+main#homepage #likes {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 0 2rem;
+}
+main#homepage #likes .like {
+  flex: 1;
 }
 
 @media screen and (max-width: 700px) {
