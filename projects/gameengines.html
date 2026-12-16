@@ -50,11 +50,60 @@
         <a href="/projects.html">Back</a>
 <h1>A Game Engine for Metroidvanias: CPSC 5791 Final Project (2026)</h1>
 
-<div class = "post_content"><p>This project is currently a work in progress and will be completed by mid-December 2026.</p>
+<div class = "post_content"><h1 id="green-duckvania">Green-Duckvania</h1>
 
-<h1 id="30-second-progress-video">30-second progress video</h1>
+<p>A tiny game maker for hand-drawn metroidvanias, coded in C++17 and SDL3.</p>
 
-<p>YouTube: <a href="https://youtu.be/TkoaESmEWc0">https://youtu.be/TkoaESmEWc0</a></p>
+<p>[Download] <a href="https://github.com/Fall26BuildingGameEngines/finalproject-imjnnanna">GitHub</a> [Documentation]</p>
+
+<h1 id="trailer">Trailer</h1>
+
+<p><a href="https://youtu.be/1RrCEYIG2rE">https://youtu.be/1RrCEYIG2rE</a></p>
+
+<p><em>Green-duckvania is a small engine and room editor for building metroidvanias, plus a short game made with them. Rooms, objects and art are all data files, gameplay scripts hot-reload while the game runs, and everything you see was drawn by hand in Procreate.</em></p>
+
+<h1 id="from-the-game-and-editor">From the game and editor</h1>
+
+<p><img src="/assets/images/duckvania/duckvania1.png" alt="" class="full" /></p>
+
+<p><img src="/assets/images/duckvania/duckvania2.png" alt="" class="full" /></p>
+
+<p><img src="/assets/images/duckvania/duckvania3.png" alt="" class="full" /></p>
+
+<p><img src="/assets/images/duckvania/duckvania4.png" alt="" class="full" /></p>
+
+<p><img src="/assets/images/duckvania/duckvania5.png" alt="" class="full" /></p>
+
+<h1 id="engine-architecture">Engine Architecture</h1>
+
+<p><img src="/assets/images/duckvania/architecture.jpg" alt="" /></p>
+
+<h1 id="download-and-build">Download and Build</h1>
+
+<ul>
+  <li>Binary: [macOS build (zip)]. Needs brew install sdl3. Unzip, then run bin/game (play) or bin/editor.</li>
+  <li>From source: ./build.sh installs SDL3 (Homebrew on macOS, apt on Ubuntu) and builds everything. Or cd Engine/src &amp;&amp; make run-game.</li>
+  <li>Controls:
+    <ul>
+      <li>Arrows/WASD move, Space jump, J attack</li>
+      <li>Enter start, R respawn, Esc quit</li>
+    </ul>
+  </li>
+</ul>
+
+<h1 id="post-mortem">Post mortem</h1>
+
+<p>Making the engine data-driven paid off more than anything else. Once rooms, prefabs and art were plain files and scripts hot-reloaded, building the world turned into decorating (very fun!), and testing was quick and efficient. Drawing the art by hand I think really gave the game a unique feel, and features like autotiling materials, the front tile layer and camera zones came from what the art and level design needed.</p>
+
+<p>I built the engine before I knew what my levels needed, which meant writing more code than necessary and then cutting it back. Next time I’d sketch a few rooms first, then build just the tools those rooms need. E.g. prefabs should have come much earlier; for most of the project, adding a new kind of object meant editing C++. I’d also have written documentation comments from the start instead of at the end (which I was warned about).</p>
+
+<p>With 8 more weeks, I’d implement the following:</p>
+
+<ol>
+  <li>A better editor: clickable buttons for room size and look instead of keyboard shortcuts, undo, and a world map showing how rooms connect.</li>
+  <li>More of the metroidvania loop: abilities that unlock new areas (the double jump, dash and wall slide animations are already drawn), save points, a boss, and sound and music, which the engine doesn’t have yet.</li>
+  <li>The pipeline: loading PNGs directly instead of converting to BMP, gamepad support, and packaging the game as a proper app with SDL included so players don’t need to install anything.</li>
+</ol>
 </div>
         <!-- <p>this site's url is: /projects/gameengines.html</p> -->
         <hr/ class="footer-hr">
