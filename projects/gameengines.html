@@ -54,34 +54,36 @@
 
 <p>A tiny game maker for hand-drawn metroidvanias, coded in C++17 and SDL3.</p>
 
-<p>[Download] <a href="https://github.com/Fall26BuildingGameEngines/finalproject-imjnnanna">GitHub</a> [Documentation]</p>
+<p><a href="/assets/duckvania/Green-duckvania-macos.zip">Download</a> <a href="https://github.com/Fall26BuildingGameEngines/finalproject-imjnnanna">GitHub</a> <a href="/assets/duckvania/html/index.html">Documentation (Doxygen)</a></p>
 
 <h1 id="trailer">Trailer</h1>
 
 <p><a href="https://youtu.be/1RrCEYIG2rE">https://youtu.be/1RrCEYIG2rE</a></p>
 
+<iframe style="width:100%; aspect-ratio:16/9;" src="https://youtu.be/1RrCEYIG2rE" title="Green-duckvania trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+
 <p><em>Green-duckvania is a small engine and room editor for building metroidvanias, plus a short game made with them. Rooms, objects and art are all data files, gameplay scripts hot-reload while the game runs, and everything you see was drawn by hand in Procreate.</em></p>
 
 <h1 id="from-the-game-and-editor">From the game and editor</h1>
 
-<p><img src="/assets/images/duckvania/duckvania1.png" alt="" class="full" /></p>
+<p><img src="/assets/duckvania/duckvania1.png" alt="" class="full" /></p>
 
-<p><img src="/assets/images/duckvania/duckvania2.png" alt="" class="full" /></p>
+<p><img src="/assets/duckvania/duckvania2.png" alt="" class="full" /></p>
 
-<p><img src="/assets/images/duckvania/duckvania3.png" alt="" class="full" /></p>
+<p><img src="/assets/duckvania/duckvania3.png" alt="" class="full" /></p>
 
-<p><img src="/assets/images/duckvania/duckvania4.png" alt="" class="full" /></p>
+<p><img src="/assets/duckvania/duckvania4.png" alt="" class="full" /></p>
 
-<p><img src="/assets/images/duckvania/duckvania5.png" alt="" class="full" /></p>
+<p><img src="/assets/duckvania/duckvania5.png" alt="" class="full" /></p>
 
 <h1 id="engine-architecture">Engine Architecture</h1>
 
-<p><img src="/assets/images/duckvania/architecture.jpg" alt="" /></p>
+<p><img src="/assets/duckvania/architecture.png" alt="" class="large" /></p>
 
 <h1 id="download-and-build">Download and Build</h1>
 
 <ul>
-  <li>Binary: [macOS build (zip)]. Needs brew install sdl3. Unzip, then run bin/game (play) or bin/editor.</li>
+  <li>Binary: <a href="/assets/duckvania/Green-duckvania-macos.zip">macOS build (zip)</a>. Needs brew install sdl3. Unzip and run bin/game (play) or bin/editor.</li>
   <li>From source: ./build.sh installs SDL3 (Homebrew on macOS, apt on Ubuntu) and builds everything. Or cd Engine/src &amp;&amp; make run-game.</li>
   <li>Controls:
     <ul>
@@ -93,9 +95,9 @@
 
 <h1 id="post-mortem">Post mortem</h1>
 
-<p>Making the engine data-driven paid off more than anything else. Once rooms, prefabs and art were plain files and scripts hot-reloaded, building the world turned into decorating (very fun!), and testing was quick and efficient. Drawing the art by hand I think really gave the game a unique feel, and features like autotiling materials, the front tile layer and camera zones came from what the art and level design needed.</p>
+<p>I think the most important part of this project that I did well on was making the engine data-driven, building a custom json parser. Because I had so much handdrawn sprites/animations and the Metroidvania demo game was so art asset-based, once rooms/prefabs/art were plain files and scripts hot-reloaded, building the world felt very intuitive and decorative, and testing was quick and efficient. Drawing the art by hand I think really gave the game a unique feel, and features like autotiling materials, the front tile layer and camera zones came from what the art and level design needed.</p>
 
-<p>I built the engine before I knew what my levels needed, which meant writing more code than necessary and then cutting it back. Next time I’d sketch a few rooms first, then build just the tools those rooms need. E.g. prefabs should have come much earlier; for most of the project, adding a new kind of object meant editing C++. I’d also have written documentation comments from the start instead of at the end (which I was warned about).</p>
+<p>If I had to do it again, I would sketch the rooms first and build just the tools those rooms need, because I did a lot of extra work building features/animating that ended up not being used, e.g. prefabs should have come much earlier. I would also have written documentation comments from the start instead of at the end (which I was warned about).</p>
 
 <p>With 8 more weeks, I’d implement the following:</p>
 
